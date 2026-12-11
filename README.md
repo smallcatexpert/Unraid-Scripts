@@ -1,7 +1,15 @@
-# Unraid-Scripts
+# Unraid Scripts
 
-A collection of scripts I use in Unraid. All credits go to the original creators of the scripts.
+Small maintenance scripts for an Unraid server.
 
-## Fix-Permissions
+## Scripts
 
-I run this script daily to fix permissions, for example, after you have moved/copied items or manually created folders.
+| Script | What it does |
+| --- | --- |
+| [Fix permissions](fix-permissions/README.md) | Recursively resets ownership and permissions on the Unraid data share. Useful after copying or moving files or creating folders manually. |
+
+Read the script's setup and scope before running it or adding it to a schedule.
+
+## License and credits
+
+See the [MIT license](LICENSE). Credit for any scripts adapted from other sources belongs to their original authors.
