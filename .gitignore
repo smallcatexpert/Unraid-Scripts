@@ -1,0 +1,7 @@
+/unifi-backup/backup/
+/compose-export/github_deploy_key*
+/compose-export/known_hosts*
+/compose-export/*.sha256*
+!/compose-export/upstream.sha256
+/compose-export/export.lock
+__pycache__/

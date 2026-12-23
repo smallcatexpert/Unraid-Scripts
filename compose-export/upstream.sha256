@@ -1,0 +1,3 @@
+c06369e91654e2ef0fb4204f75815ff9fdfd946471d20df3cb0fa3c30715ff5a  scripts/compose-export/export.sh
+f5306770e194ce8c7dfc34fd3879b0cd8c5228ce7943e3f8ac7d502f379bb97c  scripts/compose-export/Dockerfile
+13d840677e34745a130fa32acc487f0afddab527365f85aab78a43a21bd0004b  scripts/check_compose.py
