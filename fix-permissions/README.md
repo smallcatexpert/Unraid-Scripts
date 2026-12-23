@@ -7,7 +7,7 @@
 Both commands apply recursively to `/mnt/user/data/`.
 
 - Ownership is set to user `nobody` and group `users`.
-- Permissions are reset to give everyone read access and the owner and group write access. Directories are traversable, and files that already have any execute bit set remain executable.
+- Permissions are reset to give everyone read access and the owner and group write access. Directories remain traversable. With GNU chmod, the initial `a=` clears execute bits before `a+rX` runs. Regular files, including previously executable scripts, lose execute permission.
 
 ## Run on Unraid
 
