@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+*.env
+.unifi-*.lock
+.unifi-stage-*/
+__pycache__/
